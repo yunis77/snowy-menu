@@ -40,7 +40,7 @@ async function listItems(filters) {
     conditions.push(`(
       lower(item.name) LIKE ${parameter}
       OR lower(item.description) LIKE ${parameter}
-      OR lower(item.ingredients) LIKE ${parameter}
+      OR lower(CAST(item.ingredients AS TEXT)) LIKE ${parameter}
     )`);
   }
 
@@ -103,7 +103,7 @@ async function updateItem(id, changes) {
   });
   const setters = fields.map((field, index) => `${itemColumns[field]} = $${index + 2}`);
   const { rows } = await dbQuery(`
-    UPDATE menu_items SET ${setters.join(', ')}
+    UPDATE menu_items SET ${setters.join(', ')}, updated_at = CURRENT_TIMESTAMP
     WHERE id = $1
     RETURNING *
   `, [id, ...values]);

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "server.js": {
+      "includeFiles": "{frontend/**,database/catalog.json,database/schema.postgres.sql}"
+    }
+  }
+}

@@ -17,13 +17,13 @@ router.get('/', (req, res, next) => {
   return requireAuth(req, res, next);
 }, asyncRoute(async (req, res) => {
   const { rows: tables } = await query('SELECT id, table_number, status FROM restaurant_tables ORDER BY table_number');
-  const result = tables.map((table) => {
-    const activeOrder = query(`
+  const result = await Promise.all(tables.map(async (table) => {
+    const activeOrder = (await query(`
       SELECT id, order_number, customer_name, status
       FROM orders
       WHERE table_id = $1 AND status IN ($2, $3, $4, $5)
       ORDER BY created_at DESC LIMIT 1
-    `, [table.id, ...activeOrderStatuses]).rows[0] || null;
+    `, [table.id, ...activeOrderStatuses])).rows[0] || null;
     const status = activeOrder ? 'has_active_order' : table.status;
     return {
       ...table,
@@ -31,23 +31,29 @@ router.get('/', (req, res, next) => {
       available: status === 'available',
       ...(req.query.admin === 'true' ? { active_order: activeOrder } : {})
     };
-  });
+  }));
   res.json(result);
 }));
 
 router.patch('/:id/status', requireAuth, validate(idSchema, 'params'), validate(statusSchema), asyncRoute(async (req, res) => {
-  const result = transaction(() => {
-    const table = query('SELECT id, table_number, status FROM restaurant_tables WHERE id = $1', [req.params.id]).rows[0];
-    if (!table) return { error: 'missing' };
-    if (table.status === 'has_active_order') return { error: 'active' };
-    const activeOrder = query(`
-      SELECT id FROM orders
-      WHERE table_id = $1 AND status IN ($2, $3, $4, $5)
-      LIMIT 1
-    `, [table.id, ...activeOrderStatuses]).rows[0];
-    if (activeOrder) return { error: 'active' };
-    query('UPDATE restaurant_tables SET status = $2 WHERE id = $1', [table.id, req.body.status]);
-    return { table: { ...table, status: req.body.status } };
+  const result = await transaction(async (tx) => {
+    const updated = (await tx.query(`
+      UPDATE restaurant_tables
+      SET status = $2, updated_at = CURRENT_TIMESTAMP
+      WHERE id = $1
+        AND status <> 'has_active_order'
+        AND NOT EXISTS (
+          SELECT 1 FROM orders
+          WHERE table_id = restaurant_tables.id AND status IN ($3, $4, $5, $6)
+        )
+      RETURNING id, table_number, status
+    `, [req.params.id, req.body.status, ...activeOrderStatuses])).rows[0];
+    if (updated) return { table: updated };
+    const table = (await tx.query(
+      'SELECT id FROM restaurant_tables WHERE id = $1',
+      [req.params.id]
+    )).rows[0];
+    return { error: table ? 'active' : 'missing' };
   });
   if (result.error === 'missing') return res.status(404).json({ error: 'Restaurant table not found.' });
   if (result.error === 'active') {

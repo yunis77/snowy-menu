@@ -10,6 +10,10 @@ function ensureJwtSecret() {
   if (configured && configured.length >= 32 &&
       !/(placeholder|change.?me|your.?secret|example|replace)/i.test(configured)) return;
 
+  if (process.env.VERCEL) {
+    throw new Error('Set a strong JWT_SECRET in the Vercel project environment variables.');
+  }
+
   fs.mkdirSync(databaseDirectory, { recursive: true });
   if (fs.existsSync(secretFile)) {
     process.env.JWT_SECRET = fs.readFileSync(secretFile, 'utf8').trim();

@@ -1,6 +1,6 @@
 # SNOWY
 
-SNOWY is a responsive restaurant menu, ordering, and table-management app. The Express backend uses Node.js's built-in SQLite driver; it creates and seeds a persistent local database automatically. Uploaded menu photos are stored on the server filesystem.
+SNOWY is a responsive restaurant menu, ordering, and table-management app. Local development uses Node.js's built-in SQLite driver. For a hosted deployment, set `DATABASE_URL` to use PostgreSQL; uploaded photos can be stored in Supabase Storage.
 
 ## Requirements
 
@@ -13,13 +13,29 @@ npm install
 npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000). The first start creates `database/snowy.sqlite`, initializes the schema, adds 108 sample dishes across 12 categories and Tables 01–20, and creates the first administrator. No database server, SQL commands, or external credentials are needed.
+Open [http://localhost:3000](http://localhost:3000). The first start creates `database/snowy.sqlite`, initializes the schema, adds 108 sample dishes across 12 categories and Tables 01–20, and creates the first administrator. Local development requires no database server or external credentials.
 
-The generated first-admin email and password are saved once to `database/admin-credentials.txt`. Sign in at `/login.html` and save the password securely; the file and database are excluded from Git. The app generates and persists a private JWT secret automatically. An optional `.env` can override `PORT`, `DATABASE_FILE`, `UPLOAD_DIR`, `APP_ORIGIN`, and `JWT_SECRET`; `.env.example` lists supported settings.
+For local development, the generated first-admin email and password are saved once to `database/admin-credentials.txt`. Sign in at `/login.html` and save the password securely; the file and database are excluded from Git. The app generates and persists a private JWT secret locally. Hosted deployments must set `JWT_SECRET` themselves. An optional `.env` can override `PORT`, `DATABASE_FILE`, `UPLOAD_DIR`, `APP_ORIGIN`, and `JWT_SECRET`; `.env.example` lists supported settings.
 
 Run `npm run dev` for automatic restart during development. Check `/api/health` for database status. Browse the menu at `/menu.html`, order at `/cart.html`, and manage the restaurant at `/login.html`.
 
-## Deploy on Render
+## Free deployment on Vercel and Supabase
+
+The project supports a free-tier deployment with Vercel for the Express app and Supabase Free for PostgreSQL and uploaded images. The first request initializes the hosted schema and seeds the sample menu, tables, and default restaurant settings. Local SQLite data is not uploaded; existing orders, administrator accounts, and menu edits are not transferred automatically.
+
+1. Create a Supabase project on the Free plan and create a **public** Storage bucket named `menu-images`.
+2. In Supabase, copy the PostgreSQL connection string using the connection pooler, the project URL, and the service-role key. Keep the service-role key private.
+3. Import `yunis77/snowy-menu` into Vercel and keep the project root set to the repository root.
+4. Add these environment variables to the Vercel project:
+   - `DATABASE_URL` — the Supabase PostgreSQL connection-pooler URL.
+   - `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` — used only by the backend to store images.
+   - `JWT_SECRET` — a private random value at least 32 characters long.
+   - `SNOWY_ADMIN_EMAIL`, `SNOWY_ADMIN_NAME`, and `SNOWY_ADMIN_PASSWORD` — the first administrator; the password must be at least 12 characters.
+5. Deploy from Vercel. The app creates its schema and seeds the initial catalog on first startup. Sign in at `/login.html` with the administrator values you configured.
+
+Local development continues to use SQLite and the local `uploads/` folder. Vercel and Supabase free tiers have usage limits; Supabase may pause a free project after a week without activity. Free hosting is suitable for a demo or small test, not guaranteed always-on production ordering. Supabase Free currently includes 500 MB of database and 1 GB of file storage.
+
+## Paid deployment on Render
 
 The root `render.yaml` configures SNOWY as a Node web service with a persistent disk for SQLite data, uploads, and a generated administrator password. The persistent disk requires a paid Render instance.
 
@@ -32,8 +48,9 @@ The app also uses Render's `RENDER_EXTERNAL_URL` automatically when generating m
 
 ## Data and backups
 
-- SQLite data is stored in `database/snowy.sqlite` by default and survives application restarts.
-- Uploaded images are stored in `uploads/`; back up this directory along with the SQLite database.
+- Local SQLite data is stored in `database/snowy.sqlite` by default and survives application restarts.
+- Local uploaded images are stored in `uploads/`; back up this directory along with the SQLite database.
+- Hosted PostgreSQL data and Supabase Storage files are managed in their respective dashboards and should be backed up there.
 - Menu prices are editable sample prices in IQD, not verified prices from an actual restaurant. Menu image URLs in the sample catalog use unique Pexels photographs.
 - The database is seeded additively: existing category/name pairs are not duplicated or overwritten.
 - Historical orders from a previously configured database are not imported automatically.
@@ -42,7 +59,7 @@ The app also uses Render's `RENDER_EXTERNAL_URL` automatically when generating m
 
 | Method | Endpoint | Access | Purpose |
 |---|---|---|---|
-| GET | `/api/health` | Public | Check SQLite status |
+| GET | `/api/health` | Public | Check database status |
 | POST | `/api/auth/login` | Public, rate-limited | Administrator sign-in |
 | GET | `/api/menu` | Public | Search, filter, and sort available dishes |
 | GET | `/api/menu/categories` | Public | List categories |

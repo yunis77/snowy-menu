@@ -61,7 +61,7 @@ router.patch('/categories/:id', requireAuth, validate(idSchema, 'params'), valid
   const values = fields.map((field) => req.body[field]);
   const setters = fields.map((field, index) => `${field} = $${index + 2}`);
   const { rows } = await query(
-    `UPDATE categories SET ${setters.join(', ')} WHERE id = $1 RETURNING *`,
+    `UPDATE categories SET ${setters.join(', ')}, updated_at = CURRENT_TIMESTAMP WHERE id = $1 RETURNING *`,
     [req.params.id, ...values]
   );
   if (!rows[0]) return res.status(404).json({ error: 'Category not found.' });

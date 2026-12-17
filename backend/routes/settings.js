@@ -6,6 +6,7 @@ const validate = require('../middleware/validate');
 const asyncRoute = require('../utils/asyncRoute');
 
 const router = express.Router();
+const parseJson = (value) => typeof value === 'string' ? JSON.parse(value) : value;
 const webUrlSchema = z.string().url().refine((value) => /^https?:\/\//i.test(value), 'URL must use http or https.');
 const currencySchema = z.string().trim().length(3).transform((value) => value.toUpperCase())
   .refine((value) => Intl.supportedValuesOf('currency').includes(value), 'Use a valid ISO 4217 currency code.');
@@ -25,8 +26,8 @@ router.get('/', asyncRoute(async (req, res) => {
   const { rows } = await query('SELECT * FROM restaurant_settings WHERE id = 1');
   if (!rows[0]) return res.status(404).json({ error: 'Restaurant settings are not initialized.' });
   const settings = { ...rows[0] };
-  settings.opening_hours = JSON.parse(settings.opening_hours);
-  settings.social_links = JSON.parse(settings.social_links);
+  settings.opening_hours = parseJson(settings.opening_hours);
+  settings.social_links = parseJson(settings.social_links);
   res.json(settings);
 }));
 
@@ -36,13 +37,13 @@ router.patch('/', requireAuth, validate(settingsSchema), asyncRoute(async (req, 
   const values = fields.map((field) => jsonFields.has(field) ? JSON.stringify(req.body[field]) : req.body[field]);
   const setters = fields.map((field, index) => `${field} = $${index + 1}`);
   const { rows } = await query(
-    `UPDATE restaurant_settings SET ${setters.join(', ')} WHERE id = 1 RETURNING *`,
+    `UPDATE restaurant_settings SET ${setters.join(', ')}, updated_at = CURRENT_TIMESTAMP WHERE id = 1 RETURNING *`,
     values
   );
   if (!rows[0]) return res.status(404).json({ error: 'Restaurant settings are not initialized.' });
   const settings = { ...rows[0] };
-  settings.opening_hours = JSON.parse(settings.opening_hours);
-  settings.social_links = JSON.parse(settings.social_links);
+  settings.opening_hours = parseJson(settings.opening_hours);
+  settings.social_links = parseJson(settings.social_links);
   res.json(settings);
 }));
 

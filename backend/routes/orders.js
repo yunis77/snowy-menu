@@ -50,33 +50,39 @@ router.post('/track', validate(trackSchema), asyncRoute(async (req, res) => {
 
 router.get('/', requireAuth, asyncRoute(async (req, res) => {
   const { rows } = await query('SELECT * FROM orders ORDER BY created_at DESC LIMIT 100');
-  res.json(rows.map((order) => ({
+  const orders = await Promise.all(rows.map(async (order) => ({
     ...order,
-    order_items: query(
+    order_items: (await query(
       'SELECT * FROM order_items WHERE order_id = $1 ORDER BY created_at, id',
       [order.id]
-    ).rows.map((item) => ({
+    )).rows.map((item) => ({
       ...item,
-      customizations: JSON.parse(item.customizations)
+      customizations: typeof item.customizations === 'string'
+        ? JSON.parse(item.customizations)
+        : item.customizations
     })),
     restaurant_tables: order.table_id
-      ? query('SELECT table_number FROM restaurant_tables WHERE id = $1', [order.table_id]).rows[0] || null
+      ? (await query('SELECT table_number FROM restaurant_tables WHERE id = $1', [order.table_id])).rows[0] || null
       : null
   })));
+  res.json(orders);
 }));
 
 router.patch('/:id/status', requireAuth, validate(idSchema, 'params'), validate(statusSchema), asyncRoute(async (req, res) => {
-  const order = transaction(() => {
-    const updated = query(
-      'UPDATE orders SET status = $2 WHERE id = $1 RETURNING *',
+  const order = await transaction(async (tx) => {
+    const updated = (await tx.query(
+      'UPDATE orders SET status = $2, updated_at = CURRENT_TIMESTAMP WHERE id = $1 RETURNING *',
       [req.params.id, req.body.status]
-    ).rows[0];
+    )).rows[0];
     if (!updated) return null;
     if (updated.service_type === 'dine-in' && updated.table_id) {
       const tableStatus = updated.status === 'completed' ? 'needs_cleaning'
         : updated.status === 'rejected' ? 'available'
           : 'has_active_order';
-      query('UPDATE restaurant_tables SET status = $2 WHERE id = $1', [updated.table_id, tableStatus]);
+      await tx.query(
+        'UPDATE restaurant_tables SET status = $2, updated_at = CURRENT_TIMESTAMP WHERE id = $1',
+        [updated.table_id, tableStatus]
+      );
     }
     return updated;
   });

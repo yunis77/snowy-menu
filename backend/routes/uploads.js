@@ -1,12 +1,13 @@
 const express = require('express');
 const multer = require('multer');
 const crypto = require('node:crypto');
-const { writeFile, mkdir, unlink } = require('node:fs/promises');
 const path = require('node:path');
+const { writeFile, mkdir, unlink } = require('node:fs/promises');
 const uploadDirectory = require('../config/uploads');
 const { query } = require('../config/database');
 const { requireAuth } = require('../middleware/auth');
 const asyncRoute = require('../utils/asyncRoute');
+const { isConfigured, uploadImage, deleteImage } = require('../services/storageService');
 
 const router = express.Router();
 const upload = multer({
@@ -34,10 +35,19 @@ router.post('/', requireAuth, upload.single('image'), asyncRoute(async (req, res
   }
   const ext = { 'image/jpeg': '.jpg', 'image/png': '.png', 'image/webp': '.webp' }[req.file.mimetype];
   const fileName = `${crypto.randomUUID()}${ext}`;
-  await mkdir(uploadDirectory, { recursive: true });
-  await writeFile(path.join(uploadDirectory, fileName), req.file.buffer, { flag: 'wx' });
-  const origin = (process.env.APP_ORIGIN || `${req.protocol}://${req.get('host')}`).replace(/\/+$/, '');
-  res.status(201).json({ url: `${origin}/uploads/${fileName}` });
+  let url;
+  if (isConfigured()) {
+    url = await uploadImage(fileName, req.file.buffer, req.file.mimetype);
+  } else {
+    if (process.env.VERCEL) {
+      throw new Error('Configure Supabase Storage before uploading images on Vercel.');
+    }
+    await mkdir(uploadDirectory, { recursive: true });
+    await writeFile(path.join(uploadDirectory, fileName), req.file.buffer, { flag: 'wx' });
+    const origin = (process.env.APP_ORIGIN || `${req.protocol}://${req.get('host')}`).replace(/\/+$/, '');
+    url = `${origin}/uploads/${fileName}`;
+  }
+  res.status(201).json({ url });
 }));
 
 router.delete('/:filename', requireAuth, asyncRoute(async (req, res) => {
@@ -50,20 +60,26 @@ router.delete('/:filename', requireAuth, asyncRoute(async (req, res) => {
     SELECT EXISTS (
       SELECT 1 FROM menu_items
       WHERE image_url LIKE '%' || '/uploads/' || $1
+        OR image_url LIKE '%' || '/storage/v1/object/public/menu-images/' || $1
       UNION ALL
       SELECT 1 FROM restaurant_settings
       WHERE logo_url LIKE '%' || '/uploads/' || $1
+        OR logo_url LIKE '%' || '/storage/v1/object/public/menu-images/' || $1
     ) AS in_use
   `, [filename]);
   if (rows[0].in_use) {
     return res.status(409).json({ error: 'This image is still in use by a menu item or restaurant logo.' });
   }
 
-  try {
-    await unlink(path.join(uploadDirectory, filename));
-  } catch (error) {
-    if (error.code === 'ENOENT') return res.status(404).json({ error: 'Uploaded image not found.' });
-    throw error;
+  if (isConfigured()) {
+    await deleteImage(filename);
+  } else {
+    try {
+      await unlink(path.join(uploadDirectory, filename));
+    } catch (error) {
+      if (error.code === 'ENOENT') return res.status(404).json({ error: 'Uploaded image not found.' });
+      throw error;
+    }
   }
   res.status(204).end();
 }));

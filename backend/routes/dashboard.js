@@ -13,10 +13,10 @@ router.get('/', requireAuth, asyncRoute(async (req, res) => {
     query('SELECT count(*) AS count FROM menu_items')
   ]);
   res.json({
-    totalOrders: total.rows[0].count,
-    pendingOrders: pending.rows[0].count,
-    completedOrders: completed.rows[0].count,
-    menuItems: items.rows[0].count,
+    totalOrders: Number(total.rows[0].count),
+    pendingOrders: Number(pending.rows[0].count),
+    completedOrders: Number(completed.rows[0].count),
+    menuItems: Number(items.rows[0].count),
     recentOrders: orders.rows
   });
 }));
