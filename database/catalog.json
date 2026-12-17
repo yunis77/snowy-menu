@@ -1,0 +1,2314 @@
+{
+  "categories": [
+    {
+      "name": "Traditional Kurdish & Iraqi",
+      "slug": "traditional-kurdish-iraqi",
+      "sort_order": 1
+    },
+    {
+      "name": "Burgers",
+      "slug": "burgers",
+      "sort_order": 2
+    },
+    {
+      "name": "Pizza",
+      "slug": "pizza",
+      "sort_order": 3
+    },
+    {
+      "name": "Sandwiches & Wraps",
+      "slug": "sandwiches-wraps",
+      "sort_order": 4
+    },
+    {
+      "name": "Fried Chicken",
+      "slug": "fried-chicken",
+      "sort_order": 5
+    },
+    {
+      "name": "Fast Food Sides",
+      "slug": "fast-food-sides",
+      "sort_order": 6
+    },
+    {
+      "name": "Pasta",
+      "slug": "pasta",
+      "sort_order": 7
+    },
+    {
+      "name": "Main Courses",
+      "slug": "main-courses",
+      "sort_order": 8
+    },
+    {
+      "name": "Breakfast",
+      "slug": "breakfast",
+      "sort_order": 9
+    },
+    {
+      "name": "Desserts",
+      "slug": "desserts",
+      "sort_order": 10
+    },
+    {
+      "name": "Cold Drinks",
+      "slug": "cold-drinks",
+      "sort_order": 11
+    },
+    {
+      "name": "Hot Drinks",
+      "slug": "hot-drinks",
+      "sort_order": 12
+    }
+  ],
+  "items": [
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Dolma",
+      "description": "Tender vine leaves and vegetables filled with fragrant rice, herbs and slow-cooked meat, finished with a bright lemon broth.",
+      "price": 12000,
+      "photo": "iraqi,dolma,stuffed,food",
+      "ingredients": [
+        "vine leaves",
+        "rice",
+        "lamb",
+        "tomato",
+        "herbs",
+        "lemon"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/21856021/pexels-photo-21856021.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Iraqi Biryani",
+      "description": "A celebratory Iraqi rice dish layered with spiced chicken, toasted nuts, raisins and golden potato crisps.",
+      "price": 18000,
+      "photo": "iraqi,biryani,rice,food",
+      "ingredients": [
+        "basmati rice",
+        "chicken",
+        "raisins",
+        "almonds",
+        "potato",
+        "warm spices"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/30307761/pexels-photo-30307761.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Kurdish Biryani",
+      "description": "Saffron-scented Kurdish rice with tender lamb, toasted almonds and gentle baharat, served with seasonal pickles.",
+      "price": 20000,
+      "photo": "kurdish,biryani,lamb,rice",
+      "ingredients": [
+        "basmati rice",
+        "lamb",
+        "almonds",
+        "saffron",
+        "baharat",
+        "pickles"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/5695615/pexels-photo-5695615.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Chicken Biryani",
+      "description": "Long-grain basmati cooked with juicy chicken, caramelized onion and a fragrant blend of cardamom and cinnamon.",
+      "price": 17000,
+      "photo": "chicken,biryani,basmati,food",
+      "ingredients": [
+        "basmati rice",
+        "chicken",
+        "onion",
+        "cardamom",
+        "cinnamon",
+        "yogurt"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/4224304/pexels-photo-4224304.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Meat Biryani",
+      "description": "Slow-braised beef and aromatic basmati rice with warm spices, sweet raisins and a crisp potato garnish.",
+      "price": 21000,
+      "photo": "beef,biryani,rice,food",
+      "ingredients": [
+        "basmati rice",
+        "beef",
+        "raisins",
+        "potato",
+        "onion",
+        "baharat"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/40262796/pexels-photo-40262796.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Chicken Tikka",
+      "description": "Yogurt-marinated chicken grilled over high heat with smoky edges, served with flatbread and mint yogurt.",
+      "price": 14000,
+      "photo": "chicken,tikka,grilled,indian,food",
+      "ingredients": [
+        "chicken",
+        "yogurt",
+        "paprika",
+        "garlic",
+        "lemon",
+        "mint"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/28635476/pexels-photo-28635476.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Grilled Chicken",
+      "description": "Half a marinated chicken flame-grilled until golden, with garlic sauce, warm bread and crisp salad.",
+      "price": 18000,
+      "photo": "grilled,roast,chicken,food",
+      "ingredients": [
+        "chicken",
+        "garlic",
+        "lemon",
+        "paprika",
+        "flatbread",
+        "salad"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [
+        {
+          "name": "Portion",
+          "options": [
+            {
+              "name": "Half chicken",
+              "price_delta": 0
+            },
+            {
+              "name": "Whole chicken",
+              "price_delta": 14000
+            }
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/106343/pexels-photo-106343.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Chicken Shawarma",
+      "description": "Spit-roasted chicken shaved into warm flatbread with pickles, crisp vegetables and our tangy garlic toum.",
+      "price": 9000,
+      "photo": "chicken,shawarma,wrap,food",
+      "ingredients": [
+        "chicken",
+        "flatbread",
+        "pickles",
+        "garlic sauce",
+        "tomato",
+        "lettuce"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [
+        {
+          "name": "Extras",
+          "options": [
+            {
+              "name": "No extra",
+              "price_delta": 0
+            },
+            {
+              "name": "Extra chicken",
+              "price_delta": 4000
+            },
+            {
+              "name": "Extra garlic sauce",
+              "price_delta": 500
+            }
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/29306505/pexels-photo-29306505.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Meat Shawarma",
+      "description": "Thin-cut, warmly spiced beef roasted on the spit and wrapped with parsley, pickled turnip and tahini.",
+      "price": 11000,
+      "photo": "beef,shawarma,wrap,middle,eastern",
+      "ingredients": [
+        "beef",
+        "flatbread",
+        "parsley",
+        "pickled turnip",
+        "tahini",
+        "tomato"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/10572741/pexels-photo-10572741.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Kebab",
+      "description": "Charcoal-grilled minced lamb kebab seasoned with parsley and black pepper, served with grilled tomato and bread.",
+      "price": 16000,
+      "photo": "lamb,kebab,grilled,food",
+      "ingredients": [
+        "lamb",
+        "parsley",
+        "onion",
+        "black pepper",
+        "tomato",
+        "flatbread"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [
+        {
+          "name": "Portion",
+          "options": [
+            {
+              "name": "Two skewers",
+              "price_delta": 0
+            },
+            {
+              "name": "Three skewers",
+              "price_delta": 5000
+            }
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/37080236/pexels-photo-37080236.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Kofta",
+      "description": "Juicy hand-shaped beef and lamb kofta grilled with cumin, onion and fresh herbs, accompanied by tahini and bread.",
+      "price": 15000,
+      "photo": "kofta,lamb,grilled,middle,eastern",
+      "ingredients": [
+        "beef",
+        "lamb",
+        "cumin",
+        "onion",
+        "parsley",
+        "tahini"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/32986492/pexels-photo-32986492.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Quzi",
+      "description": "A slow-roasted lamb shank served over spiced rice with toasted almonds and rich, gently seasoned cooking juices.",
+      "price": 28000,
+      "photo": "lamb,shank,roasted,rice,food",
+      "ingredients": [
+        "lamb shank",
+        "rice",
+        "almonds",
+        "cardamom",
+        "onion",
+        "stock"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/5175542/pexels-photo-5175542.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Kubba",
+      "description": "Crisp bulgur shells filled with savory minced beef and onion, served hot with lemon and a spoon of yogurt.",
+      "price": 11000,
+      "photo": "kubba,bulgur,stuffed,food",
+      "ingredients": [
+        "bulgur",
+        "beef",
+        "onion",
+        "cumin",
+        "lemon",
+        "yogurt"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [
+        {
+          "name": "Portion",
+          "options": [
+            {
+              "name": "Three pieces",
+              "price_delta": 0
+            },
+            {
+              "name": "Five pieces",
+              "price_delta": 3500
+            }
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/6262219/pexels-photo-6262219.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Tashreeb",
+      "description": "Soft Iraqi flatbread soaked in a deeply savory lamb and tomato broth, topped with tender meat and chickpeas.",
+      "price": 14000,
+      "photo": "iraqi,tashreeb,stew,lamb",
+      "ingredients": [
+        "lamb",
+        "flatbread",
+        "tomato",
+        "chickpeas",
+        "onion",
+        "baharat"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/18852547/pexels-photo-18852547.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Rice with Chicken",
+      "description": "Fluffy spiced rice served with tender roast chicken, toasted vermicelli and a fresh cucumber-yogurt salad.",
+      "price": 15000,
+      "photo": "roast,chicken,rice,middle,eastern,food",
+      "ingredients": [
+        "chicken",
+        "rice",
+        "vermicelli",
+        "yogurt",
+        "cucumber",
+        "warm spices"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/7469437/pexels-photo-7469437.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Rice with Meat",
+      "description": "Slow-braised beef served over aromatic rice with toasted almonds, caramelized onion and a cup of savory broth.",
+      "price": 19000,
+      "photo": "beef,rice,almonds,middle,eastern",
+      "ingredients": [
+        "beef",
+        "basmati rice",
+        "almonds",
+        "onion",
+        "cinnamon",
+        "stock"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/29935507/pexels-photo-29935507.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Kurdish Kebab",
+      "description": "A Kurdish-style lamb and beef kebab mixed with onion and herbs, char-grilled and served with sumac onion salad.",
+      "price": 17000,
+      "photo": "kurdish,kebab,lamb,grilled",
+      "ingredients": [
+        "lamb",
+        "beef",
+        "onion",
+        "parsley",
+        "sumac",
+        "flatbread"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/11286814/pexels-photo-11286814.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Grilled Lamb",
+      "description": "Tender lamb chops marinated with lemon, garlic and herbs, finished on the charcoal grill with roasted vegetables.",
+      "price": 26000,
+      "photo": "lamb,chops,grilled,food",
+      "ingredients": [
+        "lamb chops",
+        "garlic",
+        "lemon",
+        "rosemary",
+        "eggplant",
+        "pepper"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/2871755/pexels-photo-2871755.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Mixed Grill",
+      "description": "A generous charcoal-grilled selection of lamb kebab, kofta and chicken tikka with bread, salad and sauces.",
+      "price": 26000,
+      "photo": "mixed,grill,kebab,chicken,lamb",
+      "ingredients": [
+        "lamb",
+        "beef",
+        "chicken",
+        "tomato",
+        "flatbread",
+        "garlic sauce"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [
+        {
+          "name": "Portion",
+          "options": [
+            {
+              "name": "For one",
+              "price_delta": 0
+            },
+            {
+              "name": "For two",
+              "price_delta": 18000
+            }
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/37206710/pexels-photo-37206710.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "traditional-kurdish-iraqi",
+      "name": "Chicken with Rice",
+      "description": "Home-style turmeric rice with succulent chicken, toasted almonds and a cool cucumber and yogurt accompaniment.",
+      "price": 15000,
+      "photo": "turmeric,chicken,rice,food",
+      "ingredients": [
+        "chicken",
+        "rice",
+        "turmeric",
+        "almonds",
+        "cucumber",
+        "yogurt"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/19141541/pexels-photo-19141541.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "burgers",
+      "name": "Classic Burger",
+      "description": "A juicy grilled beef patty with cheddar, lettuce, tomato and house sauce in a toasted sesame bun.",
+      "price": 10000,
+      "photo": "classic,beef,burger,food",
+      "ingredients": [
+        "beef",
+        "cheddar",
+        "lettuce",
+        "tomato",
+        "sesame bun",
+        "house sauce"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [
+        {
+          "name": "Extras",
+          "options": [
+            {
+              "name": "No extra",
+              "price_delta": 0
+            },
+            {
+              "name": "Extra cheese",
+              "price_delta": 1000
+            },
+            {
+              "name": "Extra beef patty",
+              "price_delta": 4000
+            }
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/19119497/pexels-photo-19119497.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "burgers",
+      "name": "Double Cheeseburger",
+      "description": "Two seared beef patties layered with melted cheddar, pickles and smoky burger sauce on a brioche bun.",
+      "price": 14000,
+      "photo": "double,cheeseburger,beef,food",
+      "ingredients": [
+        "beef",
+        "cheddar",
+        "pickles",
+        "brioche bun",
+        "smoky sauce"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [
+        {
+          "name": "Extras",
+          "options": [
+            {
+              "name": "No extra",
+              "price_delta": 0
+            },
+            {
+              "name": "Extra cheese",
+              "price_delta": 1000
+            },
+            {
+              "name": "Add bacon",
+              "price_delta": 2500
+            }
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/15344191/pexels-photo-15344191.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "burgers",
+      "name": "Chicken Burger",
+      "description": "Grilled chicken breast with crisp lettuce, tomato and lemon-herb mayonnaise in a soft toasted bun.",
+      "price": 9000,
+      "photo": "grilled,chicken,burger,food",
+      "ingredients": [
+        "chicken breast",
+        "lettuce",
+        "tomato",
+        "mayonnaise",
+        "brioche bun",
+        "lemon"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/9207184/pexels-photo-9207184.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "burgers",
+      "name": "Crispy Chicken Burger",
+      "description": "Crunchy buttermilk-fried chicken with slaw, dill pickles and creamy pepper dressing in a toasted bun.",
+      "price": 10000,
+      "photo": "crispy,fried,chicken,burger",
+      "ingredients": [
+        "chicken",
+        "buttermilk",
+        "slaw",
+        "pickles",
+        "pepper dressing",
+        "bun"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/15476368/pexels-photo-15476368.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "burgers",
+      "name": "Spicy Chicken Burger",
+      "description": "Crisp chicken glazed with house chili, balanced by cool lettuce and a bright lime mayonnaise.",
+      "price": 10000,
+      "photo": "spicy,chicken,burger,food",
+      "ingredients": [
+        "chicken",
+        "chili",
+        "lettuce",
+        "lime mayonnaise",
+        "bun",
+        "pickles"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/1137473/pexels-photo-1137473.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "burgers",
+      "name": "Beef Burger",
+      "description": "A thick flame-grilled beef patty with caramelized onions, melted Swiss cheese and black-pepper aioli.",
+      "price": 11000,
+      "photo": "gourmet,beef,burger,food",
+      "ingredients": [
+        "beef",
+        "Swiss cheese",
+        "onion",
+        "black pepper aioli",
+        "lettuce",
+        "bun"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/8162589/pexels-photo-8162589.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "burgers",
+      "name": "Mushroom Burger",
+      "description": "Grilled beef topped with buttery sauteed mushrooms, Swiss cheese and thyme cream on a brioche roll.",
+      "price": 12000,
+      "photo": "mushroom,swiss,burger,food",
+      "ingredients": [
+        "beef",
+        "mushrooms",
+        "Swiss cheese",
+        "thyme",
+        "cream",
+        "brioche"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/5374420/pexels-photo-5374420.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "burgers",
+      "name": "BBQ Burger",
+      "description": "Smoky barbecue-glazed beef with cheddar, crisp onion rings and tangy pickles in a toasted sesame bun.",
+      "price": 12000,
+      "photo": "bbq,beef,burger,onion,food",
+      "ingredients": [
+        "beef",
+        "cheddar",
+        "barbecue sauce",
+        "onion",
+        "pickles",
+        "sesame bun"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/15007048/pexels-photo-15007048.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "burgers",
+      "name": "Special SNOWY Burger",
+      "description": "Our signature double-stack with house-spiced beef, smoked cheese, crisp lettuce and SNOWY secret sauce.",
+      "price": 15000,
+      "photo": "special,gourmet,double,burger",
+      "ingredients": [
+        "beef",
+        "smoked cheese",
+        "lettuce",
+        "tomato",
+        "secret sauce",
+        "brioche"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [
+        {
+          "name": "Extras",
+          "options": [
+            {
+              "name": "No extra",
+              "price_delta": 0
+            },
+            {
+              "name": "Extra patty",
+              "price_delta": 4500
+            },
+            {
+              "name": "Extra cheese",
+              "price_delta": 1000
+            }
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/27988502/pexels-photo-27988502.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "pizza",
+      "name": "Margherita",
+      "description": "A classic thin-crust pizza with bright tomato, creamy mozzarella, basil and a drizzle of olive oil.",
+      "price": 10000,
+      "photo": "margherita,pizza,basil,food",
+      "ingredients": [
+        "tomato",
+        "mozzarella",
+        "basil",
+        "olive oil",
+        "pizza dough"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [
+        {
+          "name": "Size",
+          "options": [
+            {
+              "name": "9 inch",
+              "price_delta": 0
+            },
+            {
+              "name": "12 inch",
+              "price_delta": 4000
+            },
+            {
+              "name": "16 inch",
+              "price_delta": 9000
+            }
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/31596394/pexels-photo-31596394.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "pizza",
+      "name": "Pepperoni Pizza",
+      "description": "A bubbling mozzarella pizza topped with savory pepperoni and oregano on our slow-fermented crust.",
+      "price": 13000,
+      "photo": "pepperoni,pizza,cheese,food",
+      "ingredients": [
+        "pepperoni",
+        "mozzarella",
+        "tomato sauce",
+        "oregano",
+        "pizza dough"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [
+        {
+          "name": "Size",
+          "options": [
+            {
+              "name": "9 inch",
+              "price_delta": 0
+            },
+            {
+              "name": "12 inch",
+              "price_delta": 5000
+            },
+            {
+              "name": "16 inch",
+              "price_delta": 10000
+            }
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/31587831/pexels-photo-31587831.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "pizza",
+      "name": "Chicken Pizza",
+      "description": "Char-grilled chicken, mozzarella, sweet corn and roasted peppers over a light garlic-tomato base.",
+      "price": 14000,
+      "photo": "chicken,pizza,roasted,food",
+      "ingredients": [
+        "chicken",
+        "mozzarella",
+        "corn",
+        "roasted pepper",
+        "garlic",
+        "pizza dough"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [
+        {
+          "name": "Size",
+          "options": [
+            {
+              "name": "9 inch",
+              "price_delta": 0
+            },
+            {
+              "name": "12 inch",
+              "price_delta": 5000
+            },
+            {
+              "name": "16 inch",
+              "price_delta": 10000
+            }
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/19786235/pexels-photo-19786235.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "pizza",
+      "name": "BBQ Chicken Pizza",
+      "description": "Smoky barbecue chicken, red onion and mozzarella finished with fresh cilantro on a crisp golden base.",
+      "price": 15000,
+      "photo": "bbq,chicken,pizza,food",
+      "ingredients": [
+        "chicken",
+        "barbecue sauce",
+        "mozzarella",
+        "red onion",
+        "cilantro",
+        "pizza dough"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/6223186/pexels-photo-6223186.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "pizza",
+      "name": "Four Cheese Pizza",
+      "description": "A rich blend of mozzarella, cheddar, parmesan and blue cheese over a delicate garlic cream sauce.",
+      "price": 16000,
+      "photo": "four,cheese,pizza,food",
+      "ingredients": [
+        "mozzarella",
+        "cheddar",
+        "parmesan",
+        "blue cheese",
+        "garlic cream",
+        "pizza dough"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/36178132/pexels-photo-36178132.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "pizza",
+      "name": "Vegetable Pizza",
+      "description": "Roasted seasonal vegetables, olives and mozzarella with basil pesto on a crisp, airy crust.",
+      "price": 12000,
+      "photo": "vegetable,pizza,roasted,food",
+      "ingredients": [
+        "zucchini",
+        "bell pepper",
+        "olive",
+        "mozzarella",
+        "pesto",
+        "pizza dough"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/32763320/pexels-photo-32763320.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "pizza",
+      "name": "Meat Lovers Pizza",
+      "description": "A hearty combination of beef, chicken, pepperoni and mozzarella with slow-cooked tomato sauce.",
+      "price": 17000,
+      "photo": "meat,lovers,pizza,sausage,food",
+      "ingredients": [
+        "beef",
+        "chicken",
+        "pepperoni",
+        "mozzarella",
+        "tomato",
+        "pizza dough"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/9685258/pexels-photo-9685258.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "pizza",
+      "name": "Special SNOWY Pizza",
+      "description": "Our signature pie with spiced beef, grilled chicken, roasted peppers and a fresh herb finish.",
+      "price": 17000,
+      "photo": "special,supreme,pizza,food",
+      "ingredients": [
+        "beef",
+        "chicken",
+        "mozzarella",
+        "roasted pepper",
+        "tomato",
+        "herbs"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/5903382/pexels-photo-5903382.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "sandwiches-wraps",
+      "name": "Beef Shawarma",
+      "description": "Slow-roasted beef tucked into warm saj bread with tahini, pickled turnip, tomato and parsley.",
+      "price": 10000,
+      "photo": "beef,shawarma,sandwich,food",
+      "ingredients": [
+        "beef",
+        "saj bread",
+        "tahini",
+        "pickled turnip",
+        "tomato",
+        "parsley"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/19585039/pexels-photo-19585039.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "sandwiches-wraps",
+      "name": "Chicken Shawarma",
+      "description": "Juicy spit-roasted chicken wrapped in warm saj with garlic toum, crisp pickles and fresh vegetables.",
+      "price": 9000,
+      "photo": "chicken,shawarma,saj,wrap",
+      "ingredients": [
+        "chicken",
+        "saj bread",
+        "garlic toum",
+        "pickles",
+        "tomato",
+        "lettuce"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [
+        {
+          "name": "Extras",
+          "options": [
+            {
+              "name": "No extra",
+              "price_delta": 0
+            },
+            {
+              "name": "Extra chicken",
+              "price_delta": 4000
+            },
+            {
+              "name": "Extra garlic sauce",
+              "price_delta": 500
+            }
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/32845317/pexels-photo-32845317.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "sandwiches-wraps",
+      "name": "Crispy Chicken Sandwich",
+      "description": "Golden-crusted chicken breast with crunchy lettuce, tomato and a cool house-made herb dressing.",
+      "price": 10000,
+      "photo": "crispy,chicken,sandwich,food",
+      "ingredients": [
+        "chicken",
+        "lettuce",
+        "tomato",
+        "herb dressing",
+        "brioche roll"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/11256670/pexels-photo-11256670.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "sandwiches-wraps",
+      "name": "Club Sandwich",
+      "description": "A toasted triple-decker layered with chicken, turkey, egg, lettuce and tomato, served with fries.",
+      "price": 12000,
+      "photo": "club,sandwich,chicken,food",
+      "ingredients": [
+        "chicken",
+        "turkey",
+        "egg",
+        "lettuce",
+        "tomato",
+        "toast"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/19202829/pexels-photo-19202829.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "sandwiches-wraps",
+      "name": "Philly Cheesesteak",
+      "description": "Thin-sliced grilled beef with sweet peppers and onions under melted provolone in a toasted roll.",
+      "price": 14000,
+      "photo": "philly,cheesesteak,sandwich,food",
+      "ingredients": [
+        "beef",
+        "provolone",
+        "bell pepper",
+        "onion",
+        "hoagie roll"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/6416558/pexels-photo-6416558.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "sandwiches-wraps",
+      "name": "Chicken Wrap",
+      "description": "Grilled chicken, crunchy greens, cucumber and garlic yogurt rolled in a soft whole-wheat flatbread.",
+      "price": 9000,
+      "photo": "grilled,chicken,wrap,food",
+      "ingredients": [
+        "chicken",
+        "lettuce",
+        "cucumber",
+        "garlic yogurt",
+        "flatbread"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/15913640/pexels-photo-15913640.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "sandwiches-wraps",
+      "name": "Zinger Sandwich",
+      "description": "Crispy, chili-seasoned chicken with crunchy slaw and creamy sauce in a toasted sesame bun.",
+      "price": 10000,
+      "photo": "zinger,spicy,fried,chicken,sandwich",
+      "ingredients": [
+        "chicken",
+        "chili",
+        "slaw",
+        "mayonnaise",
+        "sesame bun"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/263103/pexels-photo-263103.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "sandwiches-wraps",
+      "name": "Submarine Sandwich",
+      "description": "A toasted long roll packed with grilled chicken, cheese, crisp vegetables and a light oregano dressing.",
+      "price": 11000,
+      "photo": "submarine,sub,sandwich,chicken,food",
+      "ingredients": [
+        "chicken",
+        "mozzarella",
+        "lettuce",
+        "tomato",
+        "cucumber",
+        "oregano"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/28396784/pexels-photo-28396784.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "fried-chicken",
+      "name": "Fried Chicken",
+      "description": "Juicy chicken pieces in our crisp, peppery coating, freshly fried and served with house dip.",
+      "price": 11000,
+      "photo": "southern,fried,chicken,crispy,food",
+      "ingredients": [
+        "chicken",
+        "buttermilk",
+        "flour",
+        "pepper",
+        "paprika",
+        "house dip"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [
+        {
+          "name": "Portion",
+          "options": [
+            {
+              "name": "Two pieces",
+              "price_delta": 0
+            },
+            {
+              "name": "Three pieces",
+              "price_delta": 4000
+            }
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/5652257/pexels-photo-5652257.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "fried-chicken",
+      "name": "Chicken Wings",
+      "description": "Crisp-edged wings tossed in your choice of tangy buffalo or honey barbecue glaze.",
+      "price": 10000,
+      "photo": "chicken,wings,crispy,food",
+      "ingredients": [
+        "chicken wings",
+        "buffalo sauce",
+        "barbecue glaze",
+        "ranch dip"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/33037756/pexels-photo-33037756.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "fried-chicken",
+      "name": "Chicken Strips",
+      "description": "Tender chicken breast strips coated in seasoned crumbs and fried golden, with a creamy dip.",
+      "price": 9000,
+      "photo": "chicken,strips,tenders,crispy,food",
+      "ingredients": [
+        "chicken breast",
+        "seasoned crumbs",
+        "flour",
+        "egg",
+        "garlic dip"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/6697492/pexels-photo-6697492.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "fried-chicken",
+      "name": "Chicken Nuggets",
+      "description": "Bite-sized chicken breast nuggets with a light golden crunch, served with your choice of dipping sauce.",
+      "price": 7000,
+      "photo": "chicken,nuggets,crispy,food",
+      "ingredients": [
+        "chicken breast",
+        "breadcrumbs",
+        "egg",
+        "flour",
+        "dipping sauce"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [
+        {
+          "name": "Portion",
+          "options": [
+            {
+              "name": "Six pieces",
+              "price_delta": 0
+            },
+            {
+              "name": "Ten pieces",
+              "price_delta": 3500
+            }
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/5374414/pexels-photo-5374414.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "fried-chicken",
+      "name": "Spicy Wings",
+      "description": "Crispy wings coated in a warming chili and cayenne glaze with a cooling yogurt-herb dip.",
+      "price": 11000,
+      "photo": "spicy,buffalo,chicken,wings,food",
+      "ingredients": [
+        "chicken wings",
+        "chili",
+        "cayenne",
+        "yogurt",
+        "herbs"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/36750260/pexels-photo-36750260.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "fried-chicken",
+      "name": "Chicken Tenders",
+      "description": "Hand-cut chicken tenderloins in a light crunchy crumb, served with lemon and honey mustard.",
+      "price": 9500,
+      "photo": "crispy,chicken,tenders,food",
+      "ingredients": [
+        "chicken tenderloin",
+        "breadcrumbs",
+        "lemon",
+        "honey mustard",
+        "herbs"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/14537698/pexels-photo-14537698.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "fried-chicken",
+      "name": "Chicken Bucket",
+      "description": "A shareable bucket of eight crispy chicken pieces with fries, slaw and two house dips.",
+      "price": 28000,
+      "photo": "fried,chicken,bucket,meal,food",
+      "ingredients": [
+        "chicken",
+        "seasoned flour",
+        "fries",
+        "slaw",
+        "house dips"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/6697493/pexels-photo-6697493.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "fast-food-sides",
+      "name": "Hot Dog",
+      "description": "A grilled beef frank in a toasted roll with mustard, ketchup and crunchy fried onions.",
+      "price": 6000,
+      "photo": "hot,dog,sausage,food",
+      "ingredients": [
+        "beef frank",
+        "hot dog roll",
+        "mustard",
+        "ketchup",
+        "onion"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/4113501/pexels-photo-4113501.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "fast-food-sides",
+      "name": "French Fries",
+      "description": "Golden shoestring potatoes lightly seasoned with sea salt, served piping hot.",
+      "price": 4000,
+      "photo": "french,fries,crispy,potato,food",
+      "ingredients": [
+        "potato",
+        "sea salt",
+        "vegetable oil"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [
+        {
+          "name": "Size",
+          "options": [
+            {
+              "name": "Regular",
+              "price_delta": 0
+            },
+            {
+              "name": "Large",
+              "price_delta": 2000
+            }
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/115740/pexels-photo-115740.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "fast-food-sides",
+      "name": "Loaded Fries",
+      "description": "Crispy fries covered in cheddar sauce, spiced beef, spring onion and a drizzle of garlic cream.",
+      "price": 8500,
+      "photo": "loaded,fries,cheese,food",
+      "ingredients": [
+        "potato",
+        "cheddar",
+        "beef",
+        "spring onion",
+        "garlic cream"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/29285460/pexels-photo-29285460.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "fast-food-sides",
+      "name": "Onion Rings",
+      "description": "Sweet onion rings in a delicate seasoned batter, fried crisp and served with smoky dip.",
+      "price": 5000,
+      "photo": "onion,rings,fried,crispy,food",
+      "ingredients": [
+        "onion",
+        "batter",
+        "paprika",
+        "smoky dip"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/8880734/pexels-photo-8880734.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "fast-food-sides",
+      "name": "Mozzarella Sticks",
+      "description": "Stretchy mozzarella in a golden herb crumb, served with warm marinara for dipping.",
+      "price": 7000,
+      "photo": "mozzarella,sticks,fried,food",
+      "ingredients": [
+        "mozzarella",
+        "breadcrumbs",
+        "oregano",
+        "egg",
+        "marinara"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/17121733/pexels-photo-17121733.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "fast-food-sides",
+      "name": "Chicken Popcorn",
+      "description": "Small, tender chicken bites with a crunchy spiced coating, ideal for sharing or dipping.",
+      "price": 7500,
+      "photo": "popcorn,chicken,bites,crispy,food",
+      "ingredients": [
+        "chicken",
+        "seasoned flour",
+        "paprika",
+        "garlic dip"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/37331005/pexels-photo-37331005.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "fast-food-sides",
+      "name": "Nachos",
+      "description": "Warm tortilla chips layered with melted cheese, salsa, jalapeno, sour cream and fresh guacamole.",
+      "price": 9000,
+      "photo": "nachos,tortilla,cheese,food",
+      "ingredients": [
+        "tortilla chips",
+        "cheddar",
+        "salsa",
+        "jalapeno",
+        "sour cream",
+        "guacamole"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/12557546/pexels-photo-12557546.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "pasta",
+      "name": "Alfredo Pasta",
+      "description": "Silky fettuccine folded through a classic parmesan cream sauce with cracked black pepper.",
+      "price": 12000,
+      "photo": "alfredo,fettuccine,pasta,food",
+      "ingredients": [
+        "fettuccine",
+        "cream",
+        "parmesan",
+        "butter",
+        "black pepper"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/1438672/pexels-photo-1438672.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "pasta",
+      "name": "Chicken Alfredo",
+      "description": "Fettuccine and grilled chicken in a rich parmesan cream sauce, finished with chopped parsley.",
+      "price": 15000,
+      "photo": "chicken,alfredo,fettuccine,pasta",
+      "ingredients": [
+        "fettuccine",
+        "chicken",
+        "cream",
+        "parmesan",
+        "parsley"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/5908188/pexels-photo-5908188.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "pasta",
+      "name": "Spaghetti Bolognese",
+      "description": "Slow-simmered beef and tomato ragout over spaghetti, finished with aged parmesan and basil.",
+      "price": 13000,
+      "photo": "spaghetti,bolognese,beef,pasta",
+      "ingredients": [
+        "spaghetti",
+        "beef",
+        "tomato",
+        "onion",
+        "parmesan",
+        "basil"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/31637792/pexels-photo-31637792.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "pasta",
+      "name": "Carbonara",
+      "description": "Spaghetti coated in a silky egg and parmesan sauce with crisp beef bacon and black pepper.",
+      "price": 14000,
+      "photo": "carbonara,spaghetti,pasta,food",
+      "ingredients": [
+        "spaghetti",
+        "egg",
+        "parmesan",
+        "beef bacon",
+        "black pepper"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/546945/pexels-photo-546945.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "pasta",
+      "name": "Mac and Cheese",
+      "description": "Tender macaroni in a velvety blend of cheddar and mozzarella, baked with a golden crumb topping.",
+      "price": 10000,
+      "photo": "mac,cheese,macaroni,pasta,baked",
+      "ingredients": [
+        "macaroni",
+        "cheddar",
+        "mozzarella",
+        "milk",
+        "breadcrumbs"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/32083398/pexels-photo-32083398.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "pasta",
+      "name": "Lasagna",
+      "description": "Oven-baked layers of pasta, slow-cooked beef ragu, creamy bechamel and bubbling mozzarella.",
+      "price": 15000,
+      "photo": "lasagna,beef,pasta,baked,food",
+      "ingredients": [
+        "pasta sheets",
+        "beef",
+        "tomato",
+        "bechamel",
+        "mozzarella",
+        "parmesan"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/34474031/pexels-photo-34474031.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "main-courses",
+      "name": "Grilled Steak",
+      "description": "A tender grilled steak seasoned simply, served with peppercorn jus, roasted vegetables and potatoes.",
+      "price": 28000,
+      "photo": "grilled,steak,beef,dinner,food",
+      "ingredients": [
+        "beef steak",
+        "peppercorn",
+        "potato",
+        "green beans",
+        "butter"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [
+        {
+          "name": "Doneness",
+          "options": [
+            "Medium rare",
+            "Medium",
+            "Well done"
+          ]
+        },
+        {
+          "name": "Extras",
+          "options": [
+            {
+              "name": "No extra",
+              "price_delta": 0
+            },
+            {
+              "name": "Mushroom sauce",
+              "price_delta": 2500
+            }
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/19119651/pexels-photo-19119651.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "main-courses",
+      "name": "Chicken Steak",
+      "description": "Pan-seared chicken breast with herb butter, seasonal vegetables and a delicate lemon pan sauce.",
+      "price": 18000,
+      "photo": "chicken,steak,grilled,dinner,food",
+      "ingredients": [
+        "chicken breast",
+        "herb butter",
+        "lemon",
+        "zucchini",
+        "carrot",
+        "potato"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/28292008/pexels-photo-28292008.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "main-courses",
+      "name": "Grilled Fish",
+      "description": "Fresh fish grilled with lemon and herbs, served with saffron rice and a crisp seasonal salad.",
+      "price": 22000,
+      "photo": "grilled,fish,lemon,dinner,food",
+      "ingredients": [
+        "white fish",
+        "lemon",
+        "dill",
+        "saffron rice",
+        "seasonal salad"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/8250340/pexels-photo-8250340.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "main-courses",
+      "name": "Chicken Parmesan",
+      "description": "Crisp chicken breast topped with rich tomato and melted mozzarella, served with buttered spaghetti.",
+      "price": 17000,
+      "photo": "chicken,parmesan,mozzarella,dinner,food",
+      "ingredients": [
+        "chicken breast",
+        "tomato",
+        "mozzarella",
+        "parmesan",
+        "spaghetti",
+        "basil"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/18367331/pexels-photo-18367331.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "breakfast",
+      "name": "Traditional Kurdish Breakfast",
+      "description": "A generous Kurdish morning spread of fresh cheese, eggs, olives, honey, kaymak, warm bread and tea.",
+      "price": 14000,
+      "photo": "kurdish,breakfast,cheese,bread,food",
+      "ingredients": [
+        "local cheese",
+        "eggs",
+        "olives",
+        "honey",
+        "kaymak",
+        "flatbread"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [
+        {
+          "name": "Eggs",
+          "options": [
+            "No eggs",
+            "Add two eggs"
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/5605632/pexels-photo-5605632.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "breakfast",
+      "name": "Iraqi Breakfast",
+      "description": "A comforting Iraqi breakfast with masgouf-style beans, fried egg, fresh herbs, pickles and warm samoon.",
+      "price": 12000,
+      "photo": "iraqi,breakfast,eggs,beans,food",
+      "ingredients": [
+        "beans",
+        "egg",
+        "parsley",
+        "tomato",
+        "pickles",
+        "samoon"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/4869428/pexels-photo-4869428.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "breakfast",
+      "name": "Omelette",
+      "description": "A soft three-egg omelette with herbs, tomato and your choice of cheddar or seasonal vegetables.",
+      "price": 7000,
+      "photo": "omelette,eggs,breakfast,food",
+      "ingredients": [
+        "eggs",
+        "tomato",
+        "parsley",
+        "cheddar",
+        "olive oil"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/7973627/pexels-photo-7973627.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "breakfast",
+      "name": "Fried Eggs",
+      "description": "Two farm eggs cooked to order with toasted sourdough, zaatar and a side of sliced tomato.",
+      "price": 6000,
+      "photo": "fried,eggs,toast,breakfast,food",
+      "ingredients": [
+        "eggs",
+        "sourdough",
+        "zaatar",
+        "tomato",
+        "butter"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/9225109/pexels-photo-9225109.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "breakfast",
+      "name": "Scrambled Eggs",
+      "description": "Creamy slow-scrambled eggs with chives and butter on warm toast, served with grilled tomato.",
+      "price": 6500,
+      "photo": "scrambled,eggs,toast,breakfast",
+      "ingredients": [
+        "eggs",
+        "butter",
+        "chives",
+        "toast",
+        "tomato"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/18340438/pexels-photo-18340438.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "breakfast",
+      "name": "Pancakes",
+      "description": "A stack of fluffy buttermilk pancakes with seasonal fruit, maple syrup and a little whipped cream.",
+      "price": 8000,
+      "photo": "pancakes,berries,breakfast,food",
+      "ingredients": [
+        "flour",
+        "buttermilk",
+        "egg",
+        "berries",
+        "maple syrup",
+        "cream"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/6529790/pexels-photo-6529790.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "breakfast",
+      "name": "Waffles",
+      "description": "Freshly pressed golden waffles with berries, maple syrup and a scoop of softly whipped cream.",
+      "price": 8500,
+      "photo": "waffles,berries,breakfast,food",
+      "ingredients": [
+        "flour",
+        "egg",
+        "butter",
+        "berries",
+        "maple syrup",
+        "cream"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/4963802/pexels-photo-4963802.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "breakfast",
+      "name": "French Toast",
+      "description": "Thick brioche dipped in vanilla custard, griddled golden and served with cinnamon and honey.",
+      "price": 8000,
+      "photo": "french,toast,brioche,breakfast,food",
+      "ingredients": [
+        "brioche",
+        "egg",
+        "milk",
+        "vanilla",
+        "cinnamon",
+        "honey"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/10806942/pexels-photo-10806942.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "breakfast",
+      "name": "Cheese Sandwich",
+      "description": "Warm toasted samoon filled with melted local cheese, tomato and a pinch of aromatic zaatar.",
+      "price": 5500,
+      "photo": "cheese,toast,sandwich,breakfast,food",
+      "ingredients": [
+        "samoon",
+        "local cheese",
+        "tomato",
+        "zaatar",
+        "butter"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/34000092/pexels-photo-34000092.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "breakfast",
+      "name": "Breakfast Platter",
+      "description": "Two eggs, grilled sausage, hash browns, sauteed mushrooms, tomatoes and warm toast in one hearty plate.",
+      "price": 13000,
+      "photo": "full,breakfast,platter,eggs,food",
+      "ingredients": [
+        "eggs",
+        "sausage",
+        "potato",
+        "mushrooms",
+        "tomato",
+        "toast"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/5840403/pexels-photo-5840403.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "desserts",
+      "name": "Cheesecake",
+      "description": "Baked vanilla cheesecake on a buttery biscuit base, served with a bright seasonal berry compote.",
+      "price": 7000,
+      "photo": "cheesecake,berry,dessert,food",
+      "ingredients": [
+        "cream cheese",
+        "biscuit",
+        "vanilla",
+        "berry compote",
+        "cream"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/32517227/pexels-photo-32517227.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "desserts",
+      "name": "Chocolate Cake",
+      "description": "Moist dark chocolate sponge layered with silky ganache and finished with cocoa and chocolate curls.",
+      "price": 6500,
+      "photo": "chocolate,cake,ganache,dessert",
+      "ingredients": [
+        "cocoa",
+        "flour",
+        "egg",
+        "dark chocolate",
+        "cream",
+        "butter"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/18613262/pexels-photo-18613262.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "desserts",
+      "name": "Brownies",
+      "description": "Fudgy dark chocolate brownies with a delicate crackly top, served warm with vanilla cream.",
+      "price": 5000,
+      "photo": "brownies,chocolate,dessert,food",
+      "ingredients": [
+        "dark chocolate",
+        "cocoa",
+        "butter",
+        "egg",
+        "flour",
+        "vanilla"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/4597835/pexels-photo-4597835.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "desserts",
+      "name": "Tiramisu",
+      "description": "Espresso-soaked sponge layered with mascarpone cream and a generous dusting of bitter cocoa.",
+      "price": 7500,
+      "photo": "tiramisu,coffee,mascarpone,dessert",
+      "ingredients": [
+        "mascarpone",
+        "espresso",
+        "sponge",
+        "cocoa",
+        "cream"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/19119979/pexels-photo-19119979.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "desserts",
+      "name": "Ice Cream",
+      "description": "Three scoops of creamy house-selected ice cream, served with a crisp wafer and seasonal fruit.",
+      "price": 5000,
+      "photo": "ice,cream,scoops,dessert,food",
+      "ingredients": [
+        "milk",
+        "cream",
+        "vanilla",
+        "seasonal fruit",
+        "wafer"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [
+        {
+          "name": "Flavor",
+          "options": [
+            "Vanilla",
+            "Chocolate",
+            "Strawberry"
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/1683546/pexels-photo-1683546.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "desserts",
+      "name": "Dessert Waffles",
+      "description": "Warm Belgian waffles with chocolate sauce, toasted hazelnuts and a scoop of vanilla ice cream.",
+      "price": 9000,
+      "photo": "belgian,waffle,chocolate,dessert,food",
+      "ingredients": [
+        "waffle",
+        "chocolate",
+        "hazelnut",
+        "vanilla ice cream",
+        "cream"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/5848187/pexels-photo-5848187.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "desserts",
+      "name": "Dessert Pancakes",
+      "description": "Soft pancakes filled with banana and chocolate, finished with toasted nuts and a little honey.",
+      "price": 8500,
+      "photo": "chocolate,banana,pancakes,dessert,food",
+      "ingredients": [
+        "pancake",
+        "banana",
+        "chocolate",
+        "hazelnut",
+        "honey"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/6758386/pexels-photo-6758386.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "desserts",
+      "name": "Kunafa",
+      "description": "Golden shredded pastry filled with warm sweet cheese, soaked in orange-blossom syrup and pistachio.",
+      "price": 8000,
+      "photo": "kunafa,cheese,syrup,dessert,food",
+      "ingredients": [
+        "kataifi pastry",
+        "sweet cheese",
+        "orange blossom",
+        "syrup",
+        "pistachio"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/6262168/pexels-photo-6262168.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "desserts",
+      "name": "Baklava",
+      "description": "Delicate layers of crisp filo filled with pistachio and walnuts, lightly glazed with fragrant syrup.",
+      "price": 5000,
+      "photo": "baklava,pistachio,filo,dessert,food",
+      "ingredients": [
+        "filo pastry",
+        "pistachio",
+        "walnut",
+        "butter",
+        "syrup"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [
+        {
+          "name": "Portion",
+          "options": [
+            {
+              "name": "Two pieces",
+              "price_delta": 0
+            },
+            {
+              "name": "Four pieces",
+              "price_delta": 3000
+            }
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/20183029/pexels-photo-20183029.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "desserts",
+      "name": "Chocolate Fondant",
+      "description": "A warm individual chocolate fondant with a soft molten center, paired with vanilla ice cream.",
+      "price": 8000,
+      "photo": "chocolate,fondant,lava,cake,dessert",
+      "ingredients": [
+        "dark chocolate",
+        "butter",
+        "egg",
+        "flour",
+        "vanilla ice cream"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/14565941/pexels-photo-14565941.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "cold-drinks",
+      "name": "Coca-Cola",
+      "description": "A chilled classic cola served over ice with a fresh lemon wedge.",
+      "price": 1500,
+      "photo": "cola,ice,glass,drink",
+      "ingredients": [
+        "cola",
+        "ice",
+        "lemon"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/8879626/pexels-photo-8879626.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "cold-drinks",
+      "name": "Pepsi",
+      "description": "A cold, refreshing Pepsi served with plenty of ice.",
+      "price": 1500,
+      "photo": "cola,soft,drink,ice,glass",
+      "ingredients": [
+        "cola",
+        "ice"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/5105656/pexels-photo-5105656.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "cold-drinks",
+      "name": "7UP",
+      "description": "A crisp lemon-lime soda poured cold over ice with a slice of citrus.",
+      "price": 1500,
+      "photo": "lemon,lime,soda,drink,ice",
+      "ingredients": [
+        "lemon-lime soda",
+        "ice",
+        "lemon"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/11009224/pexels-photo-11009224.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "cold-drinks",
+      "name": "Sprite",
+      "description": "A sparkling lemon-lime soft drink served chilled with ice.",
+      "price": 1500,
+      "photo": "lemon,lime,soft,drink,ice",
+      "ingredients": [
+        "lemon-lime soda",
+        "ice"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/5860659/pexels-photo-5860659.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "cold-drinks",
+      "name": "Water",
+      "description": "Chilled still mineral water, served in a sealed bottle.",
+      "price": 1000,
+      "photo": "mineral,water,bottle,drink",
+      "ingredients": [
+        "mineral water"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/7690201/pexels-photo-7690201.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "cold-drinks",
+      "name": "Fresh Orange Juice",
+      "description": "Freshly squeezed oranges served cold with their natural sweetness and bright citrus finish.",
+      "price": 4000,
+      "photo": "fresh,orange,juice,glass,drink",
+      "ingredients": [
+        "fresh orange"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/30900665/pexels-photo-30900665.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "cold-drinks",
+      "name": "Lemon Mint",
+      "description": "A refreshing blend of fresh lemon, garden mint and crushed ice, lightly sweetened to order.",
+      "price": 4500,
+      "photo": "lemon,mint,drink,glass,refreshing",
+      "ingredients": [
+        "lemon",
+        "mint",
+        "ice",
+        "sugar"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/8215136/pexels-photo-8215136.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "cold-drinks",
+      "name": "Mango Juice",
+      "description": "Ripe mango blended until smooth into a sunny, naturally sweet chilled juice.",
+      "price": 4500,
+      "photo": "mango,smoothie,juice,glass,drink",
+      "ingredients": [
+        "mango",
+        "water",
+        "ice"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/4955257/pexels-photo-4955257.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "cold-drinks",
+      "name": "Strawberry Juice",
+      "description": "Sweet strawberries blended fresh and served cold with a little squeeze of lemon.",
+      "price": 4500,
+      "photo": "strawberry,juice,smoothie,drink,glass",
+      "ingredients": [
+        "strawberry",
+        "lemon",
+        "ice"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/28053288/pexels-photo-28053288.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "cold-drinks",
+      "name": "Iced Tea",
+      "description": "House-brewed black tea chilled with lemon and a touch of honey over ice.",
+      "price": 3000,
+      "photo": "iced,tea,lemon,glass,drink",
+      "ingredients": [
+        "black tea",
+        "lemon",
+        "honey",
+        "ice"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/11009226/pexels-photo-11009226.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "cold-drinks",
+      "name": "Milkshake",
+      "description": "A thick hand-spun milkshake made with real ice cream and your choice of classic flavor.",
+      "price": 6000,
+      "photo": "milkshake,straw,glass,drink,dessert",
+      "ingredients": [
+        "milk",
+        "ice cream",
+        "vanilla"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [
+        {
+          "name": "Flavor",
+          "options": [
+            "Vanilla",
+            "Chocolate",
+            "Strawberry"
+          ]
+        }
+      ],
+      "image_url": "https://images.pexels.com/photos/17429505/pexels-photo-17429505.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "hot-drinks",
+      "name": "Espresso",
+      "description": "A short, balanced double espresso pulled to order with a rich crema.",
+      "price": 2500,
+      "photo": "espresso,coffee,crema,cup,drink",
+      "ingredients": [
+        "espresso coffee"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/38523136/pexels-photo-38523136.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "hot-drinks",
+      "name": "Americano",
+      "description": "A smooth double espresso lengthened with hot water for a clean, aromatic cup.",
+      "price": 3000,
+      "photo": "americano,black,coffee,cup,drink",
+      "ingredients": [
+        "espresso coffee",
+        "hot water"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/1235706/pexels-photo-1235706.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "hot-drinks",
+      "name": "Cappuccino",
+      "description": "A double espresso topped with silky steamed milk and a soft layer of foam.",
+      "price": 4000,
+      "photo": "cappuccino,coffee,foam,cup,drink",
+      "ingredients": [
+        "espresso",
+        "steamed milk",
+        "milk foam"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/111159/pexels-photo-111159.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "hot-drinks",
+      "name": "Latte",
+      "description": "A mellow espresso blended with steamed milk and a thin, velvety foam finish.",
+      "price": 4000,
+      "photo": "latte,coffee,milk,foam,cup",
+      "ingredients": [
+        "espresso",
+        "steamed milk"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/765162/pexels-photo-765162.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "hot-drinks",
+      "name": "Hot Chocolate",
+      "description": "A comforting cup of melted dark chocolate and steamed milk topped with whipped cream.",
+      "price": 4000,
+      "photo": "hot,chocolate,cocoa,cup,drink",
+      "ingredients": [
+        "dark chocolate",
+        "milk",
+        "cream",
+        "cocoa"
+      ],
+      "popular": true,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/4913342/pexels-photo-4913342.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "hot-drinks",
+      "name": "Kurdish Tea",
+      "description": "Strong black tea brewed in the Kurdish style and served piping hot in a traditional glass.",
+      "price": 1500,
+      "photo": "kurdish,black,tea,glass,drink",
+      "ingredients": [
+        "black tea",
+        "water"
+      ],
+      "popular": true,
+      "featured": true,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/28617425/pexels-photo-28617425.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "hot-drinks",
+      "name": "Black Tea",
+      "description": "Freshly steeped black tea with a clear, brisk finish, served plain or with lemon.",
+      "price": 1500,
+      "photo": "black,tea,cup,glass,drink",
+      "ingredients": [
+        "black tea",
+        "water",
+        "lemon"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/1493080/pexels-photo-1493080.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "category": "hot-drinks",
+      "name": "Green Tea",
+      "description": "A delicate cup of green tea with a fresh, clean taste and gently grassy aroma.",
+      "price": 2000,
+      "photo": "green,tea,cup,drink",
+      "ingredients": [
+        "green tea",
+        "water"
+      ],
+      "popular": false,
+      "featured": false,
+      "customizations": [],
+      "image_url": "https://images.pexels.com/photos/746383/pexels-photo-746383.jpeg?auto=compress&cs=tinysrgb&w=900"
+    }
+  ]
+}

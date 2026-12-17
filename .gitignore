@@ -1,0 +1,11 @@
+node_modules/
+.env
+uploads/
+database/*.sqlite
+database/*.sqlite-shm
+database/*.sqlite-wal
+database/.jwt-secret
+database/admin-credentials.txt
+snowy project.zip
+npm-debug.log*
+.DS_Store

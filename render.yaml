@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: snowy-restaurant
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    disk:
+      name: snowy-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_FILE
+        value: /var/data/snowy.sqlite
+      - key: UPLOAD_DIR
+        value: /var/data/uploads
+      - key: JWT_SECRET
+        generateValue: true
+      - key: SNOWY_ADMIN_EMAIL
+        value: owner@snowy.local
+      - key: SNOWY_ADMIN_NAME
+        value: SNOWY Owner
+      - key: SNOWY_ADMIN_PASSWORD
+        generateValue: true
